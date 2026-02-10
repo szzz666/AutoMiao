@@ -1,0 +1,6 @@
+name: AutoMiao
+main: top.szzz666.AutoMiao.AutoMiaoMain
+version: "1.0.0"
+author: szzz666
+api: ["1.0.0"]
+description: AutoMiao plugin

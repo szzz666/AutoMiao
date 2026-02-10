@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="AutoMiao">
+    <output-path>$PROJECT_DIR$/../TestServer/plugins</output-path>
+    <root id="archive" name="AutoMiao.jar">
+      <element id="module-output" name="AutoMiao" />
+    </root>
+  </artifact>
+</component>
