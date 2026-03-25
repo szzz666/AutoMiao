@@ -40,10 +40,17 @@ public class pluginUtil {
         text = text.trim();
         String endPunctuation = "。？！.!?";
         char lastChar = text.charAt(text.length() - 1);
+
         if (endPunctuation.indexOf(lastChar) != -1) {
+            if (text.length() >= 2 && text.charAt(text.length() - 2) == '喵') {
+                return text;
+            }
             return text.substring(0, text.length() - 1) + "喵" + lastChar;
         }
         else {
+            if (text.endsWith("喵")) {
+                return text;
+            }
             return text + "喵";
         }
     }
